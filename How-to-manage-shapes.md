@@ -6,7 +6,6 @@ _Installare l'applicazione Word._
 1. Aprire l'applicazione Word.
 2. Creare un nuovo documento.
 
-![](https://github.com/ValentinaMella/Tech-writing-sample/blob/main/Giraffa.jpg)
 ![](https://github.com/ValentinaMella/Tech-writing-sample/blob/main/WORD.jpg)
 
 ### Result
