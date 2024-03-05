@@ -7,7 +7,7 @@ _Installare l'applicazione Word._
 2. Creare un nuovo documento.
 
 ![](https://github.com/ValentinaMella/Tech-writing-sample/blob/main/Giraffa.jpg)
-
+![](https://github.com/ValentinaMella/Tech-writing-sample/blob/main/Word.jpg)
 ### Result
 _In this section provide information on the expected result, once the user performs the steps of the task._
 ### Example
