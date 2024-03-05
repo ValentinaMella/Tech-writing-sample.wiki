@@ -9,3 +9,4 @@
 
 ![](https://github.com/ValentinaMella/Tech-writing-sample/blob/main/Giraffa.jpg)
 
+[Valentina(mailto:valentina.mella@salvagninigroup.com)
