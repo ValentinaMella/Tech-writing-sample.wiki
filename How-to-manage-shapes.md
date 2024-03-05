@@ -4,7 +4,7 @@ _La presente procedura descrive come inserire, modificare le proprietà delle fo
 _Installare l'applicazione Word._
 ### Steps
 _1. Aprire l'applicazione Word.
-2. Creare un nuovo documento.
+_2. Creare un nuovo documento.
 _
 ### Result
 _In this section provide information on the expected result, once the user performs the steps of the task._
