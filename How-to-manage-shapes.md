@@ -3,8 +3,8 @@ _La presente procedura descrive come inserire, modificare le proprietà delle fo
 ### Prerequisites
 _Installare l'applicazione Word._
 ### Steps
-_1. Aprire l'applicazione Word.
-_2. Creare un nuovo documento.
+1. Aprire l'applicazione Word.
+2. Creare un nuovo documento.
 
 _
 ### Result
