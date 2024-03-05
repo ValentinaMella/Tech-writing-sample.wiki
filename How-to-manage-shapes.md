@@ -5,6 +5,7 @@ _Installare l'applicazione Word._
 ### Steps
 1. Aprire l'applicazione Word.
 2. Creare un nuovo documento.
+
 ![](file:///C:/Users/valentina.mella/Desktop/Senza%20titolo-1.jpg)
 
 ### Result
